@@ -1,0 +1,15 @@
+const tabs = document.querySelectorAll('.page--active .page-header .segmented button');
+tabs[1].click();
+await new Promise(r => setTimeout(r, 400));
+document.querySelectorAll('.swatch-cell .swatch')[3].click();
+const panel = document.querySelectorAll('.page--active .settings-stack')[1];
+const seg = panel.querySelectorAll('.segmented');
+seg[0].querySelectorAll('button')[2].click();
+const sliders = panel.querySelectorAll('input.range');
+const set = (el, v) => { el.value = String(v); el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };
+set(sliders[0], 40);
+set(sliders[1], 6);
+set(sliders[2], 110);
+await new Promise(r => setTimeout(r, 1200));
+document.querySelector('.page--active').scrollTop = 9999;
+await new Promise(r => setTimeout(r, 900));

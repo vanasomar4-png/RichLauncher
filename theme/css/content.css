@@ -1,0 +1,237 @@
+﻿/* Mods and resources page, appearance settings and other additions of the content update. */
+
+.content-types {
+  margin-bottom: 18px;
+}
+
+.content-view[hidden] {
+  display: none;
+}
+
+.content-view .page-header {
+  margin-bottom: 18px;
+}
+
+.page-title--small {
+  font-size: 22px;
+}
+
+.toolbar__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-soft);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.world-icon {
+  image-rendering: auto;
+  object-fit: cover;
+}
+
+.mod-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Settings */
+.input--number {
+  width: 120px;
+}
+
+.size-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.size-row__times {
+  color: var(--color-text-muted);
+}
+
+.slider-value {
+  min-width: 64px;
+  text-align: right;
+}
+
+.swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+}
+
+.swatch-cell {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.swatch-cell__label {
+  color: var(--color-text-soft);
+  font-size: 11px;
+}
+
+.swatch {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: var(--swatch, #a8f0d0);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), 0 6px 14px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform var(--duration-base) var(--ease-spring), border-color var(--duration-fast);
+}
+
+.swatch:hover {
+  transform: scale(1.1);
+}
+
+.swatch--active {
+  border-color: var(--color-text);
+  transform: scale(1.1);
+}
+
+.swatch--custom {
+  overflow: hidden;
+  background:
+    conic-gradient(from 0deg, #ff6b6b, #ffd479, #7de6b8, #7cc8ff, #c1a6ff, #ff6b6b);
+}
+
+.swatch--custom.swatch--active {
+  background: var(--swatch);
+}
+
+.swatch__picker {
+  position: absolute;
+  inset: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  opacity: 0;
+  cursor: pointer;
+}
+
+
+/* Mods and resources page, appearance settings and other additions of the content update. */
+
+.content-types {
+  margin-bottom: 18px;
+}
+
+.content-view[hidden] {
+  display: none;
+}
+
+.content-view .page-header {
+  margin-bottom: 18px;
+}
+
+.page-title--small {
+  font-size: 22px;
+}
+
+.toolbar__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-soft);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.world-icon {
+  image-rendering: auto;
+  object-fit: cover;
+}
+
+.mod-row__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Settings */
+.input--number {
+  width: 120px;
+}
+
+.size-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.size-row__times {
+  color: var(--color-text-muted);
+}
+
+.slider-value {
+  min-width: 64px;
+  text-align: right;
+}
+
+.swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+}
+
+.swatch-cell {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.swatch-cell__label {
+  color: var(--color-text-soft);
+  font-size: 11px;
+}
+
+.swatch {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  background: var(--swatch, #a8f0d0);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), 0 6px 14px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: transform var(--duration-base) var(--ease-spring), border-color var(--duration-fast);
+}
+
+.swatch:hover {
+  transform: scale(1.1);
+}
+
+.swatch--active {
+  border-color: var(--color-text);
+  transform: scale(1.1);
+}
+
+.swatch--custom {
+  overflow: hidden;
+  background:
+    conic-gradient(from 0deg, #ff6b6b, #ffd479, var(--color-accent-strong), #7cc8ff, #c1a6ff, #ff6b6b);
+}
+
+.swatch--custom.swatch--active {
+  background: var(--swatch);
+}
+
+.swatch__picker {
+  position: absolute;
+  inset: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  opacity: 0;
+  cursor: pointer;
+}
+

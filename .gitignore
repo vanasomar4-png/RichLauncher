@@ -1,0 +1,14 @@
+node_modules/ 
+dist/ 
+build/ 
+out/ 
+release/ 
+*.exe 
+*.zip 
+.env
+
+*.bak*
+
+.richlauncher_backups/
+*backup*
+*.bak*

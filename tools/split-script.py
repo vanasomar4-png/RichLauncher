@@ -1,0 +1,5 @@
+t = open(r'D:\RichLauncher_Base_130\source\tools\patch-builds-main.py', encoding='utf-8').read()
+b = t.index("patch('main/ipc/contentIpc.js'")
+head_end = t.index('# ---------------- buildsService ----------------')
+open(r'D:\RichLauncher_Base_130\source\tools\patch-builds-main2.py', 'w', encoding='utf-8').write(t[:head_end] + t[b:])
+print('second script written')

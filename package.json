@@ -1,0 +1,87 @@
+{
+  "name": "richlauncher",
+  "productName": "RichLauncher",
+  "version": "1.6.0",
+  "description": "Minecraft Java Edition launcher for Windows",
+  "main": "src/main/index.js",
+  "author": "RichLauncher",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1",
+    "adm-zip": "0.6.1"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.richlauncher.app",
+    "productName": "RichLauncher",
+    "copyright": "Copyright © 2026 RichLauncher",
+    "compression": "maximum",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json",
+      "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+      "!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}",
+      "!**/node_modules/*.d.ts",
+      "!**/*.map"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "${productName}-Setup-${version}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "RichLauncher",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false
+    },
+    "fileAssociations": [
+      {
+        "ext": "richsettings",
+        "name": "RichLauncher Settings",
+        "description": "Файл профиля настроек RichLauncher",
+        "icon": "build/icon.ico"
+      },
+      {
+        "ext": "richtheme",
+        "name": "RichLauncher Theme",
+        "description": "Тема оформления RichLauncher",
+        "icon": "build/icon.ico"
+      },
+      {
+        "ext": "richpack",
+        "name": "RichLauncher Modpack",
+        "description": "Сборка Minecraft для RichLauncher",
+        "icon": "build/icon.ico"
+      }
+    ]
+  }
+}
