@@ -27,8 +27,8 @@
 
 ## 🚀 Скачать готовую сборку
 
-* **Новые релизы (1.5.0 и скорый выход 1.6.0):** выкладываются эксклюзивно в Telegram-канале 👉 **[t.me/richlauncher](https://t.me/richlauncher)**
-* **Архивная версия (1.3.0):** доступна для прямой загрузки на официальном сайте 👉 **[richlauncher.site.je](http://richlauncher.site.je)**
+* **Новые релизы (1.5.0 и скорый выход 1.6.0):** выкладываются эксклюзивно в Telegram-канале 👉 **[https:/t.me/richlauncher](https://t.me/richlauncher)**
+* **Архивная версия (1.3.0):** доступна для прямой загрузки на официальном сайте 👉 **[https:/richlauncher.site.je](http://richlauncher.site.je)**
 
 ---
 
@@ -36,7 +36,7 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/vanasomar4-png/RichLauncher
    cd RichLauncher
    ```
 2. Установите зависимости:
